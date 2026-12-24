@@ -4,74 +4,121 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cuddlynxh Knitting Directory</title>
-<style>
-  :root { color-scheme: light dark; }
-  body {
-    max-width: 40rem;
-    margin: 0 auto;
-    padding: 2.5rem 1.25rem 4rem;
-    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    color: #222;
-    background: #fff;
-  }
-  @media (prefers-color-scheme: dark) {
-    body { color: #e6e6e6; background: #16181c; }
-    a { color: #8ab4f8; }
-  }
-  h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
-  h2 { font-size: 1.15rem; margin-top: 2.25rem; }
-  .sub { color: #666; margin-top: 0; }
-  @media (prefers-color-scheme: dark) { .sub { color: #a0a0a0; } }
-  ul { padding-left: 1.25rem; }
-  li { margin-bottom: 0.4rem; }
-  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ddd; font-size: 0.9rem; }
-  @media (prefers-color-scheme: dark) { footer { border-top-color: #333; } }
-</style>
+<meta name="description" content="A personal, single-user tool for keeping track of knitting patterns and yarn. It runs locally on its author&rsquo;s own computer.">
+<meta name="theme-color" content="#f4b82e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#43340b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="art/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<h1>Cuddlynxh Knitting Directory</h1>
-<p class="sub">A personal, single-user tool for keeping track of knitting patterns and yarn.</p>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-current="page"><img src="art/icon.svg" alt="" width="32" height="32">Knitting Directory</a>
+    <nav aria-label="Main">
+      <a href="#does">What it does</a>
+      <a href="#apis">APIs</a>
+      <a href="#data">Data</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
 
-<h2>What it is</h2>
-<p>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="words">
+      <h1>Cuddlynxh Knitting Directory</h1>
+      <p class="sub">A personal, single-user tool for keeping track of knitting patterns and yarn.</p>
+      <h2>What it is</h2>
+      <p>
   The Knitting Directory is a small application I wrote for myself. It runs locally on my own
   computer &mdash; there is no hosted service, no sign-up, and no other users. It is not a product,
   and it is not distributed to anyone.
 </p>
+    </div>
+    <img src="art/lynx.svg" width="600" height="494" alt="A knitted swatch of a lynx&rsquo;s face, still on the needle, with a ball of pink yarn beside it">
+  </div>
+</div>
 
-<h2>What it does</h2>
-<ul>
-  <li>Keeps a browsable directory of knitting patterns, with yardage, gauge, needle size and size range.</li>
-  <li>Records the yarn I already own, and works out which patterns I have enough yarn for.</li>
-  <li>Scores patterns against my own measurements and style preferences.</li>
-  <li>Stores my own notes on patterns I have made or want to make.</li>
-</ul>
+<section class="section" id="does" aria-labelledby="does-h">
+  <div class="wrap">
+    <h2 id="does-h">What it does</h2>
+    <ul class="jobs">
+      <li>
+        <svg viewBox="0 0 260 180" aria-hidden="true"><rect width="260" height="180" fill="#2b3186"/><path d="M58 40h150a8 8 0 0 1 8 8v132H50V48a8 8 0 0 1 8-8Z" fill="#141852"/><path d="M52 30h150a8 8 0 0 1 8 8v142H44V38a8 8 0 0 1 8-8Z" fill="#fbeed6"/><circle cx="127" cy="46" r="6" fill="#2b3186"/><g font-family="Figtree, sans-serif" font-size="13" font-weight="600" fill="#1d2054"><text x="62" y="84">Yardage</text><text x="62" y="110">Gauge</text><text x="62" y="136">Needle size</text><text x="62" y="162">Size range</text></g><g stroke="#e0476f" stroke-width="4" stroke-linecap="round" fill="none"><path d="M150 80q6-9 12 0t12 0 12 0"/><path d="M150 100h36M150 95v10M162 95v10M174 95v10M186 95v10"/><path d="M150 132h32"/><path d="M150 158h14M172 158h14"/></g><circle cx="187" cy="132" r="5" fill="#e0476f"/></svg>
+        <p>Keeps a browsable directory of knitting patterns, with yardage, gauge, needle size and size range.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 260 180" aria-hidden="true"><rect width="260" height="180" fill="#f7c9d3"/><path d="M0 142h260v38H0Z" fill="#d93a66"/><path d="M0 142h260v9H0Z" fill="#a81f4a"/><g transform="translate(58 106)"><circle r="36" fill="#2b3186"/><g fill="none" stroke="#7c83dd" stroke-width="3" stroke-linecap="round"><path d="M-29 -11Q0 -40 29 -11M-33 0Q0 -25 33 0M-11 32Q-4 4 25 22M-23 25Q-11 -4 32 11"/></g></g><g transform="translate(130 106)"><circle r="36" fill="#e8913a"/><g fill="none" stroke="#ffcf8f" stroke-width="3" stroke-linecap="round"><path d="M-29 -11Q0 -40 29 -11M-33 0Q0 -25 33 0M-11 32Q-4 4 25 22M-23 25Q-11 -4 32 11"/></g></g><g transform="translate(202 106)"><circle r="36" fill="#fbeed6"/><g fill="none" stroke="#d9b98a" stroke-width="3" stroke-linecap="round"><path d="M-29 -11Q0 -40 29 -11M-33 0Q0 -25 33 0M-11 32Q-4 4 25 22M-23 25Q-11 -4 32 11"/></g></g><g transform="translate(94 45)"><circle r="36" fill="#d93a66"/><g fill="none" stroke="#ffb3c6" stroke-width="3" stroke-linecap="round"><path d="M-29 -11Q0 -40 29 -11M-33 0Q0 -25 33 0M-11 32Q-4 4 25 22M-23 25Q-11 -4 32 11"/></g></g><circle cx="187" cy="44" r="23" fill="#1d2054"/><path d="m176 45 8 8 14-17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <p>Records the yarn I already own, and works out which patterns I have enough yarn for.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 260 180" aria-hidden="true"><rect width="260" height="180" fill="#f4b82e"/><path d="M96 38 60 54 26 118l28 16 20-34v80h112v-80l20 34 28-16-34-64-36-16q-34 26-68 0Z" fill="#2b3186"/><path d="M96 38q34 26 68 0l9 4q-43 36-86 0Z" fill="#fbeed6"/><path d="M74 106h112v24H74Z" fill="#fbeed6"/><path d="M74 130h112v6H74Z" fill="#141852" opacity=".5"/><path d="M84 106v12M96 106v8M108 106v12M120 106v8M132 106v12M144 106v8M156 106v12M168 106v8M180 106v12" stroke="#d93a66" stroke-width="3"/></svg>
+        <p>Scores patterns against my own measurements and style preferences.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 260 180" aria-hidden="true"><rect width="260" height="180" fill="#d93a66"/><g transform="rotate(-5 130 100)"><path d="M62 34h146v170H62Z" fill="#8c153b"/><path d="M54 26h146v170H54Z" fill="#fbeed6"/><path d="M54 26h22v170H54Z" fill="#2b3186"/><g stroke="#1d2054" stroke-width="4" stroke-linecap="round" fill="none"><path d="M92 58q6-8 12 0t12 0 12 0 12 0 12 0M92 82q6-8 12 0t12 0 12 0 12 0 12 0 12 0M92 106q6-8 12 0t12 0 12 0"/></g><path d="M150 122l10 16 10-16M150 138l10 16 10-16" fill="none" stroke="#e8913a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+        <p>Stores my own notes on patterns I have made or want to make.</p>
+      </li>
+    </ul>
+  </div>
+</section>
 
-<h2>How it uses APIs</h2>
-<p>
+<section class="section apis" id="apis" aria-labelledby="apis-h">
+  <div class="wrap">
+    <div>
+      <h2 id="apis-h">How it uses APIs</h2>
+      <p>
   The application reads pattern and yarn information from the
   <a href="https://www.ravelry.com/">Ravelry</a> API using my own read-only key.
 </p>
 <p>
   It requests access to the Pinterest API for one purpose: to read <em>my own</em> boards and pins,
   so that knitting patterns I have saved to Pinterest can be pulled into the same directory
-  alongside everything else. It does not read other people's data, does not post or publish
+  alongside everything else. It does not read other people&rsquo;s data, does not post or publish
   anything, and does not act on behalf of anyone but me.
 </p>
+    </div>
+    <div class="flow">
+      <div class="from">
+        <div class="node"><h3>Ravelry</h3><p>Pattern and yarn information, with a read-only key</p></div>
+        <div class="node"><h3>Pinterest</h3><p>My own boards and pins, read only, once access is approved</p></div>
+      </div>
+      <svg class="strands" viewBox="0 0 80 200" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round">
+        <g class="across"><path vector-effect="non-scaling-stroke" d="M0 48C50 48 30 98 78 98"/><path vector-effect="non-scaling-stroke" d="M0 152C50 152 30 102 78 102"/></g>
+        <path class="down" vector-effect="non-scaling-stroke" d="M40 0C52 60 28 140 40 200"/>
+      </svg>
+      <div class="node home"><h3>Knitting Directory</h3><p>Runs on my own computer. It posts and publishes nothing.</p></div>
+    </div>
+  </div>
+</section>
 
-<h2>Where the data lives</h2>
-<p>
+<section class="section data" id="data" aria-labelledby="data-h">
+  <div class="wrap">
+    <svg class="shelf" viewBox="0 0 560 330" role="img" aria-label="Five labelled boxes on shelves: patterns, yarn, measurements, notes and API keys"><g font-family="Figtree, sans-serif" font-size="18" font-weight="650" fill="#1d2054"><path d="M24 34h240v110H24Z" fill="#2b3186"/><path d="M252 34h12v110h-12Z" fill="#000" opacity=".15"/><rect x="40" y="70.0" width="196" height="38" rx="4" fill="#fbeed6"/><text x="138.0" y="95.0" text-anchor="middle">Patterns</text><path d="M280 54h150v90H280Z" fill="#d93a66"/><path d="M418 54h12v90h-12Z" fill="#000" opacity=".15"/><rect x="296" y="80.0" width="106" height="38" rx="4" fill="#fbeed6"/><text x="349.0" y="105.0" text-anchor="middle">Yarn</text><path d="M24 204h204v90H24Z" fill="#e8913a"/><path d="M216 204h12v90h-12Z" fill="#000" opacity=".15"/><rect x="40" y="230.0" width="160" height="38" rx="4" fill="#fbeed6"/><text x="120.0" y="255.0" text-anchor="middle">Measurements</text><path d="M244 184h136v110H244Z" fill="#d93a66"/><path d="M368 184h12v110h-12Z" fill="#000" opacity=".15"/><rect x="260" y="220.0" width="92" height="38" rx="4" fill="#fbeed6"/><text x="306.0" y="245.0" text-anchor="middle">Notes</text><path d="M396 204h144v90H396Z" fill="#2b3186"/><path d="M528 204h12v90h-12Z" fill="#000" opacity=".15"/><rect x="412" y="230.0" width="100" height="38" rx="4" fill="#fbeed6"/><text x="462.0" y="255.0" text-anchor="middle">API keys</text></g><g transform="translate(486 110)"><circle r="34" fill="#f4b82e"/><g fill="none" stroke="#fff0bd" stroke-width="3" stroke-linecap="round"><path d="M-27 -10Q0 -37 27 -10M-32 0Q0 -24 32 0M-10 31Q-3 3 24 20M-22 24Q-10 -3 30 10"/></g></g><path d="M0 144h560v14H0ZM0 294h560v14H0Z" fill="#c98a4b"/><path d="M0 158h560v6H0ZM0 308h560v6H0Z" fill="#8f5a2a"/></svg>
+    <div>
+      <h2 id="data-h">Where the data lives</h2>
+      <p>
   Everything the application stores &mdash; patterns, yarn, measurements, notes, API keys &mdash;
   is kept in files on my own machine. Nothing is uploaded to a server, shared with third parties,
   or sold. See the <a href="privacy.html">privacy policy</a> for the full statement.
 </p>
+    </div>
+  </div>
+</section>
 
-<footer>
-  <p>
-    Contact: <a href="mailto:REPLACE-WITH-YOUR-CONTACT-EMAIL">REPLACE-WITH-YOUR-CONTACT-EMAIL</a><br>
-    <a href="privacy.html">Privacy policy</a>
-  </p>
+</main>
+
+<div class="band" aria-hidden="true"></div>
+<footer class="foot">
+  <div class="wrap">
+    <p>Contact: <a href="mailto:REPLACE-WITH-YOUR-CONTACT-EMAIL">REPLACE-WITH-YOUR-CONTACT-EMAIL</a></p>
+    <p><a href="privacy.html">Privacy policy</a></p>
+  </div>
 </footer>
 
 </body>
